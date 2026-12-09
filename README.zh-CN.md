@@ -94,7 +94,7 @@ App.spec            PyInstaller 打包配置
 images/             示例内容图与风格图
 UI.png              上面的界面截图
 docs/examples/      几张效果图
-docs/reports/       课程论文与实验报告
+docs/reports/       课程论文与实验报告（仅本地，不入库）
 requirements.txt    依赖
 ```
 
