@@ -1,0 +1,15 @@
+# build artifacts / caches
+build/
+dist/
+__pycache__/
+*.pyc
+.idea/
+.venv/
+venv/
+# pretrained weights (torchvision downloads vgg19_bn here, ~549 MB)
+model/
+# generated results
+output/
+output*.jpg
+# course reports
+*.docx
