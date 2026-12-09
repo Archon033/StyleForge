@@ -12,4 +12,7 @@ model/
 output/
 output*.jpg
 # course reports
-*.docx
+/*.docx
+
+# 课程论文与报告含个人信息，不入库
+docs/reports/*.docx

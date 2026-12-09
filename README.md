@@ -94,6 +94,7 @@ App.spec            PyInstaller packaging spec
 images/             sample content and style images
 UI.png              screenshot used above
 docs/examples/      a few result images
+docs/reports/       course paper and lab report (Chinese)
 requirements.txt    dependencies
 ```
 
