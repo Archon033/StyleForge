@@ -1,6 +1,6 @@
-# Neural Style Transfer (PyTorch + PyQt5)
+# StyleForge
 
-> Classic Gatys-style neural style transfer: VGG19-BN as feature extractor, LBFGS optimising a single output image, Gram-matrix style loss — with both a PyQt5 desktop GUI and a command line for batch runs.
+> Turn any photo into a painting: neural style transfer in PyTorch (VGG19-BN features, LBFGS optimisation, Gram-matrix style loss), with a PyQt5 desktop GUI and a batch command line.
 
 English | [中文](README.zh-CN.md)
 
